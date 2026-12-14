@@ -19,6 +19,8 @@ During the process, I realised that I had messed up my crystal connection so I f
 finalyy when I ran the ECR once again, finally it executed suceeesly with 0 errors and just 2 warning, which I am not sure what they are
 Thus with the scematics thus completed I plan to move to the next step
 
+**Total time spent: 3h**
+
 <img width="659" height="434" alt="Screen Shot 2026-12-14 at 01 43 53 AM" src="https://github.com/user-attachments/assets/d12a9365-acb1-4a3c-8387-2bcacebf314c" />
 <img width="1538" height="836" alt="Screen Shot 2026-12-14 at 01 41 30 AM" src="https://github.com/user-attachments/assets/3b903f5e-0e24-47d2-ac7c-5c6d1eeaa411" />
 <img width="1106" height="808" alt="Screen Shot 2026-12-14 at 01 16 21 AM" src="https://github.com/user-attachments/assets/322b0a59-1afb-4489-89a3-c21ac0083e96" />
