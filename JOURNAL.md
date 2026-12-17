@@ -49,3 +49,45 @@ The last part was a bit tricky where I did not know where and how to route but s
 and also before exporting i also rounded the sides and the corners to make it less sharper,and later when i checked with the 3D model, i realised that the usb c was not even visible and only after I checked multiple sources that I found out that this was not an issue and the kicad applicatin might not have the full 3d model for the usb c receptacle , which mght be the reason, other than that everything went quite well, and I learnt a lot of stuff in the past week, finally I exported the files and pushed all of it to github and make it open source under the mit license
 
 **Total time spent: 8h** ( in two days)
+
+
+
+<img width="1426" height="797" alt="Screen Shot 2026-12-15 at 22 07 34 PM" src="https://github.com/user-attachments/assets/3edd9ab5-d0d5-4d9b-9447-373cc1003899" />
+<img width="1388" height="747" alt="Screen Shot 2026-12-15 at 22 10 43 PM" src="https://github.com/user-attachments/assets/a8f3871a-1778-49dc-a38d-5f25c7dff28c" />
+<img width="760" height="731" alt="Screen Shot 2026-12-15 at 22 16 09 PM" src="https://github.com/user-attachments/assets/4ca70597-dccb-493d-baab-c66d73edb785" />
+<img width="1212" height="685" alt="Screen Shot 2026-12-15 at 22 22 29 PM" src="https://github.com/user-attachments/assets/fe653f69-0a69-49f8-a111-a75baff8fee1" />
+<img width="1904" height="985" alt="Screen Shot 2026-12-15 at 22 37 17 PM" src="https://github.com/user-attachments/assets/dea786b1-3994-4299-8c99-f46dd60816d6" />
+<img width="874" height="799" alt="Screen Shot 2026-12-15 at 22 45 39 PM" src="https://github.com/user-attachments/assets/15eac7c1-4a25-4ba5-a276-71d2e7e4de5b" />
+<img width="1312" height="842" alt="Screen Shot 2026-12-15 at 22 48 50 PM" src="https://github.com/user-attachments/assets/21f00d35-91c5-43fe-8a22-1b489c7858aa" />
+<img width="862" height="771" alt="Screen Shot 2026-12-15 at 23 14 45 PM" src="https://github.com/user-attachments/assets/2dd4aee0-e1b6-4f03-b541-384dd745528a" />
+<img width="1681" height="840" alt="Screen Shot 2026-12-15 at 23 17 10 PM" src="https://github.com/user-attachments/assets/b21e9b06-2c48-4b5c-9fc6-747406702fa7" />
+<img width="865" height="748" alt="Screen Shot 2026-12-15 at 23 40 50 PM" src="https://github.com/user-attachments/assets/bfd581e2-c9db-4e29-a6c6-ef3db9291ca2" />
+<img width="679" height="659" alt="Screen Shot 2026-12-15 at 23 44 53 PM" src="https://github.com/user-attachments/assets/86a8072a-36e2-438e-a65a-061248ba7a29" />
+<img width="1090" height="771" alt="Screen Shot 2026-12-15 at 23 44 59 PM" src="https://github.com/user-attachments/assets/da0d76d2-cbd6-4173-bb4f-f0c4603aec45" />
+<img width="1090" height="780" alt="Screen Shot 2026-12-15 at 23 45 03 PM" src="https://github.com/user-attachments/assets/a2559374-f92d-446f-8997-c17f58b897c3" />
+<img width="1913" height="979" alt="Screen Shot 2026-12-15 at 23 52 19 PM" src="https://github.com/user-attachments/assets/4b8f05f5-10ec-4bbb-931d-6357b7091bec" />
+<img width="884" height="337" alt="Screen Shot 2026-12-16 at 00 02 50 AM" src="https://github.com/user-attachments/assets/086eb406-22c0-4344-b2bd-dd78510eb323" />
+<img width="1111" height="772" alt="Screen Shot 2026-12-16 at 00 05 17 AM" src="https://github.com/user-attachments/assets/97ba6a5d-946b-40e8-92dc-40f175f2b939" />
+<img width="1249" height="720" alt="Screen Shot 2026-12-16 at 00 08 31 AM" src="https://github.com/user-attachments/assets/5ae47843-1454-4f11-8fa8-88154a4019d2" />
+<img width="451" height="556" alt="Screen Shot 2026-12-16 at 17 36 59 PM" src="https://github.com/user-attachments/assets/b7b3220b-cbe1-458b-8068-f701d718457f" />
+<img width="725" height="604" alt="Screen Shot 2026-12-16 at 17 39 13 PM" src="https://github.com/user-attachments/assets/d6ec0ced-42bf-4a5d-8dba-3ee53351e4a4" />
+<img width="1594" height="741" alt="Screen Shot 2026-12-16 at 17 46 07 PM" src="https://github.com/user-attachments/assets/523fbccd-5ded-4402-8d79-25e320f5bbf3" />
+<img width="1490" height="744" alt="Screen Shot 2026-12-16 at 17 51 05 PM" src="https://github.com/user-attachments/assets/8c1f434a-d164-42f9-ae9f-d3eefb153cd4" />
+<img width="1305" height="573" alt="Screen Shot 2026-12-16 at 17 57 24 PM" src="https://github.com/user-attachments/assets/a1c467bf-d922-482b-b0f8-7a97e7181f99" />
+<img width="1426" height="693" alt="Screen Shot 2026-12-16 at 17 57 33 PM" src="https://github.com/user-attachments/assets/c9e6d1e9-b082-44ea-b8c2-4aee3df834e8" />
+<img width="1531" height="782" alt="Screen Shot 2026-12-16 at 23 38 46 PM" src="https://github.com/user-attachments/assets/cd0f7019-0613-4bf2-86ba-72fe2834b9fc" />
+<img width="908" height="520" alt="Screen Shot 2026-12-16 at 23 40 20 PM" src="https://github.com/user-attachments/assets/c9174d0c-533e-44ce-bbab-e90d6f65aafb" />
+<img width="1353" height="652" alt="Screen Shot 2026-12-16 at 23 44 02 PM" src="https://github.com/user-attachments/assets/9c811e29-17c5-4b90-843b-67ce3e2ab453" />
+<img width="1920" height="1080" alt="Screen Shot 2026-12-16 at 23 48 59 PM" src="https://github.com/user-attachments/assets/6281e796-95f5-477e-b6cd-7e7a73d8a19d" />
+<img width="1920" height="1080" alt="Screen Shot 2026-12-16 at 23 55 10 PM" src="https://github.com/user-attachments/assets/a9a2aa43-992d-42fd-bcda-33672e29654b" />
+<img width="1449" height="949" alt="Screen Shot 2026-12-17 at 00 03 55 AM" src="https://github.com/user-attachments/assets/17fa5613-9e32-4241-bd16-d3ac474810f1" />
+<img width="1920" height="1080" alt="Screen Shot 2026-12-17 at 00 05 28 AM" src="https://github.com/user-attachments/assets/cae25ea0-4e57-42a7-b2c0-513531c7fe83" />
+<img width="1920" height="1080" alt="Screen Shot 2026-12-17 at 00 06 57 AM" src="https://github.com/user-attachments/assets/2a6e8f02-5dab-4790-85bd-8906470967ab" />
+<img width="1920" height="1080" alt="Screen Shot 2026-12-17 at 00 19 26 AM" src="https://github.com/user-attachments/assets/40280074-0875-4c2d-b124-e52c2272b6c1" />
+<img width="1450" height="785" alt="Screen Shot 2026-12-17 at 00 22 08 AM" src="https://github.com/user-attachments/assets/8523d247-a23b-4c34-be7e-0f396bf1230c" />
+<img width="1537" height="763" alt="Screen Shot 2026-12-17 at 00 24 15 AM" src="https://github.com/user-attachments/assets/5bb124d2-73e8-4794-b010-7b563fc382de" />
+<img width="631" height="472" alt="Screen Shot 2026-12-17 at 00 25 22 AM" src="https://github.com/user-attachments/assets/68dcc976-473d-48e6-9e5c-2db83eec2790" />
+<img width="678" height="511" alt="Screen Shot 2026-12-17 at 00 39 32 AM" src="https://github.com/user-attachments/assets/577c7b5d-28e3-4f3d-ba53-7b12483c5d00" />
+So this is the very final result of the project, that I put my heart and soul in,  
+
+## Total Time Taken to complete the entire project 10.5 hours
