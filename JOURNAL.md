@@ -36,3 +36,16 @@ Thus with the scematics thus completed I plan to move to the next step
 <img width="1348" height="782" alt="Screen Shot 2026-12-13 at 23 24 39 PM" src="https://github.com/user-attachments/assets/dfd34440-af54-4eb4-b6f2-6531f9670211" />
 <img width="1886" height="946" alt="Screen Shot 2026-12-13 at 23 19 39 PM" src="https://github.com/user-attachments/assets/65dad4ed-99f5-4a39-a90b-c38af6a6cc5b" />
 <img width="1916" height="1079" alt="Screen Shot 2026-12-13 at 23 16 10 PM" src="https://github.com/user-attachments/assets/75dcfb15-abfe-4161-ab13-ce8591fa38e4" />
+
+
+# December 15 and 16: Routing, DRC Verification
+
+
+So today I finally completed my 4 port USB hub finally my first project right from the schematics to the final design all have been succcessfully done,
+and the DRC is finally clean with zero errors
+
+The last part was a bit tricky where I did not know where and how to route but somehow, after some gruelling effort I somehow finlly completed it with clean circuits and tracks
+
+and also before exporting i also rounded the sides and the corners to make it less sharper,and later when i checked with the 3D model, i realised that the usb c was not even visible and only after I checked multiple sources that I found out that this was not an issue and the kicad applicatin might not have the full 3d model for the usb c receptacle , which mght be the reason, other than that everything went quite well, and I learnt a lot of stuff in the past week, finally I exported the files and pushed all of it to github and make it open source under the mit license
+
+**Total time spent: 8h** ( in two days)
